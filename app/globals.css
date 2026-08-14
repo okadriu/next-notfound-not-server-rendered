@@ -1,0 +1,9 @@
+/* The theme rule the not-found docs recommend, scoped to the theme selector
+   the root layout sets. See README — it never applies to the initial HTML of a
+   `notFound()` response, because neither the attribute nor this file is there. */
+html[data-theme="light"] body {
+  background-color: rgb(1, 2, 3);
+}
+html[data-theme="dark"] body {
+  background-color: rgb(4, 5, 6);
+}
